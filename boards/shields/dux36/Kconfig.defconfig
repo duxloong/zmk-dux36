@@ -1,0 +1,6 @@
+if SHIELD_DUX36
+
+config ZMK_KEYBOARD_NAME
+    default "dux36"
+
+endif
